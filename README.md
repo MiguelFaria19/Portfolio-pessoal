@@ -48,6 +48,22 @@ npm run lint     # executa a análise estática
 npm run preview  # visualiza localmente a versão de produção
 ```
 
+## Publicação no GitHub Pages
+
+O projeto possui um workflow em `.github/workflows/deploy.yml` que gera e publica a pasta `dist` a cada atualização da branch `main`.
+
+Antes do primeiro deploy, configure em **GitHub > Settings > Pages > Build and deployment**:
+
+- **Source:** GitHub Actions
+
+Depois, envie as alterações para o GitHub:
+
+```bash
+git add .
+git commit -m "fix: configura publicação no GitHub Pages"
+git push origin main
+```
+
 ## Contato
 
 - E-mail: migueldsf3@gmail.com
